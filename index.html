@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Code - Agence de Développement Web & Design</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <img src="logo.jpg" alt="Creative Code Logo" class="logo-img">
+                    Creative<span>Code</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#formations">Formations</a></li>
+                    <li><a href="#equipe">Équipe</a></li>
+                    <li><a href="#process">Processus</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+        <div class="hero-background"></div>
+        <div class="container">
+            <h1>Solutions Digitales Innovantes</h1>
+            <p>Creative Code transforme vos idées en expériences digitales exceptionnelles. Notre équipe de quatre experts vous accompagne dans tous vos projets web et mobiles.</p>
+            <div class="hero-btns">
+                <a href="#services" class="btn">Nos Services</a>
+                <a href="#formations" class="btn btn-secondary">Nos Formations</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nos Services</h2>
+                <p>Découvrez notre gamme complète de services pour répondre à tous vos besoins digitaux.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Développement Web</h3>
+                    <p>Création de sites web sur mesure, responsifs et optimisés pour les performances et le référencement.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Applications Mobiles</h3>
+                    <p>Développement d'applications iOS et Android intuitives et performantes pour vos utilisateurs.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Design UI/UX</h3>
+                    <p>Conception d'interfaces utilisateur attrayantes et d'expériences utilisateur optimisées.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>E-commerce</h3>
+                    <p>Solutions e-commerce complètes pour développer votre activité en ligne et augmenter vos ventes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formations Section -->
+    <section id="formations" class="formations-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nos Formations</h2>
+                <p>Développez vos compétences avec nos formations professionnelles en développement web et design.</p>
+            </div>
+            <div class="formations-grid">
+                <div class="formation-card">
+                    <div class="formation-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Développement Web Fullstack</h3>
+                    <p>Maîtrisez HTML, CSS, JavaScript, Node.js et les bases de données pour créer des applications web complètes.</p>
+                    <ul class="formation-details">
+                        <li><i class="fas fa-clock"></i> Durée: 3 mois</li>
+                        <li><i class="fas fa-user-graduate"></i> Niveau: Débutant à Avancé</li>
+                        <li><i class="fas fa-certificate"></i> Certificat inclus</li>
+                    </ul>
+                    <div class="formation-price">150,000 FCFA</div>
+                    <button class="btn formation-btn" data-formation="Développement Web Fullstack">S'inscrire</button>
+                </div>
+                <div class="formation-card">
+                    <div class="formation-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Design UI/UX</h3>
+                    <p>Apprenez à créer des interfaces utilisateur intuitives et des expériences utilisateur mémorables.</p>
+                    <ul class="formation-details">
+                        <li><i class="fas fa-clock"></i> Durée: 2 mois</li>
+                        <li><i class="fas fa-user-graduate"></i> Niveau: Débutant à Intermédiaire</li>
+                        <li><i class="fas fa-certificate"></i> Certificat inclus</li>
+                    </ul>
+                    <div class="formation-price">120,000 FCFA</div>
+                    <button class="btn formation-btn" data-formation="Design UI/UX">S'inscrire</button>
+                </div>
+                <div class="formation-card">
+                    <div class="formation-icon">
+                        <i class="fas fa-mobile"></i>
+                    </div>
+                    <h3>E-commerce</h3>
+                    <p>complètez pour développer votre activité en ligne et augmenter vos ventes.</p>
+                    <ul class="formation-details">
+                        <li><i class="fas fa-clock"></i> Durée: 2.5 mois</li>
+                        <li><i class="fas fa-user-graduate"></i> Niveau: Intermédiaire</li>
+                        <li><i class="fas fa-certificate"></i> Certificat inclus</li>
+                    </ul>
+                    <div class="formation-price">40,000 FCFA</div>
+                    <button class="btn formation-btn" data-formation="Développement Mobile">S'inscrire</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="equipe" class="team-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Notre Équipe</h2>
+                <p>Découvrez les quatre talents qui composent Creative Code et qui mettent leur expertise à votre service.</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-img">
+                        <img src="Img-3.jpeg" alt="Jean-Eudes AVOCEGAMOU" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        <div class="member-img-fallback">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3>Jean-Eudes AVOCEGAMOU</h3>
+                        <p>Développeur Full Stack</p>
+                        <p>Designer Graphique et Développeur Web Full Stack, passionné par la création visuelle et le développement de solutions numériques innovantes.</p>
+                        <a href="https://eudesavgm.github.io/monportfolio/#projects" class="member-link">Voir le profil <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-img">
+                        <img src="Img-2.jpeg" alt="Roysten KOSSOU" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        <div class="member-img-fallback">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3>Roysten KOSSOU</h3>
+                        <p>Graphiste UI/UX</p>
+                        <p>Jeune graphiste passionné, créatif et en constante évolution. Entre design digital, identité visuelle et créations artistiques.</p>
+                        <a href="https://juste702.github.io/RoystenDesign_Portfolio/#portfolio" class="member-link">Voir le profil <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-img">
+                        <img src="Img-5.jpeg" alt="Juste BIDOUZO" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        <div class="member-img-fallback">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3>Juste BIDOUZO</h3>
+                        <p>Développeur web</p>
+                        <p>Développeur web passionné, il crée des interfaces modernes et interactives. Entre code et créativité, il unit front et backend.</p>
+                        <a href="https://www.facebook.com/juste.baudouin.56" class="member-link">Voir le profil <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-img">
+                        <img src="Img-4.jpeg" alt="Samuel Avocevou" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        <div class="member-img-fallback">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3>Samuel Avocevou</h3>
+                        <p>Graphic designer</p>
+                        <p>Créateur visuel passionné spécialisé en design graphique, branding et intelligence artificielle. Fondateur de TonSonPerso.</p>
+                        <a href="https://www.whatsapp.com/catalog/22957783280/?app_absent=0" class="member-link">Voir le profil <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process">
+        <div class="container">
+            <div class="section-title">
+                <h2>Notre Processus</h2>
+                <p>Découvrez comment nous transformons vos idées en solutions digitales performantes.</p>
+            </div>
+            <div class="process-container">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Recueillir les exigences</h3>
+                        <p>Nous commençons par comprendre vos besoins, vos objectifs et votre vision pour créer une solution sur mesure.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Conseils d'experts et atelier</h3>
+                        <p>Notre équipe vous propose des solutions innovantes et organise des ateliers pour affiner le concept.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Évaluation du projet</h3>
+                        <p>Nous établissons un planning détaillé et un budget précis pour votre projet.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Conception UX/UI</h3>
+                        <p>Nos designers créent des maquettes et prototypes pour visualiser l'expérience utilisateur.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3>Développement</h3>
+                        <p>Nos développeurs transforment les designs en solutions fonctionnelles avec les technologies modernes.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">6</div>
+                    <div class="step-content">
+                        <h3>Lancement et support</h3>
+                        <p>Nous déployons votre solution et assurons un support continu pour son bon fonctionnement.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contactez-nous</h2>
+                <p>N'hésitez pas à nous contacter pour discuter de votre projet ou pour toute demande d'information.</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Informations de contact</h3>
+                    <p>Nous sommes à votre disposition pour répondre à toutes vos questions et vous accompagner dans la réalisation de vos projets digitaux.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>creativecode.serj@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+229 57783280</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Bénin</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <h3><i class="fas fa-file-alt"></i> Informations</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="prenom">Prénom *</label>
+                                    <input type="text" id="prenom" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="nom">Nom *</label>
+                                    <input type="text" id="nom" class="form-control" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">E-mail *</label>
+                                    <input type="email" id="email" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="telephone">Numéro de téléphone *</label>
+                                    <input type="tel" id="telephone" class="form-control" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <h3><i class="fas fa-building"></i> Entreprise</h3>
+                            <div class="form-group">
+                                <label for="entreprise">Nom de l'entreprise *</label>
+                                <input type="text" id="entreprise" class="form-control" required>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="secteur">Secteur d'activité</label>
+                                    <select id="secteur" class="form-control">
+                                        <option value="">Sélectionnez un secteur</option>
+                                        <option value="Technologie">Technologie</option>
+                                        <option value="Commerce">Commerce</option>
+                                        <option value="Services">Services</option>
+                                        <option value="Industrie">Industrie</option>
+                                        <option value="Autre">Autre</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="budget">Budget disponible</label>
+                                    <select id="budget" class="form-control">
+                                        <option value="">Sélectionnez un budget</option>
+                                        <option value="500-1000">500 - 1000 €</option>
+                                        <option value="1000-3000">1000 - 3000 €</option>
+                                        <option value="3000-5000">3000 - 5000 €</option>
+                                        <option value="5000+">Plus de 5000 €</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <h3><i class="fas fa-concierge-bell"></i> Services</h3>
+                            <p>Quel projet numérique souhaitez-vous lancer avec nous ?</p>
+                            <div class="services-checkboxes">
+                                <div class="checkbox-group">
+                                    <input type="checkbox" id="service1" name="services" value="Développement Web">
+                                    <label for="service1">Développement Web</label>
+                                </div>
+                                <div class="checkbox-group">
+                                    <input type="checkbox" id="service2" name="services" value="Applications Mobiles">
+                                    <label for="service2">Applications Mobiles</label>
+                                </div>
+                                <div class="checkbox-group">
+                                    <input type="checkbox" id="service3" name="services" value="Design UI/UX">
+                                    <label for="service3">Design UI/UX</label>
+                                </div>
+                                <div class="checkbox-group">
+                                    <input type="checkbox" id="service4" name="services" value="E-commerce">
+                                    <label for="service4">E-commerce</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <h3><i class="fas fa-envelope"></i> Message</h3>
+                            <div class="form-group">
+                                <label for="sujet">Sujet *</label>
+                                <input type="text" id="sujet" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" rows="5" class="form-control" required></textarea>
+                            </div>
+                        </div>
+
+                        <!-- Anti-robot verification -->
+                        <div class="robot-verification">
+                            <div class="verification-question" id="verificationQuestion">
+                                Vérification de sécurité: Quel est le résultat de 7 + 3 ?
+                            </div>
+                            <div class="verification-options">
+                                <button type="button" class="verification-btn" data-value="9">9</button>
+                                <button type="button" class="verification-btn" data-value="10">10</button>
+                                <button type="button" class="verification-btn" data-value="11">11</button>
+                                <button type="button" class="verification-btn" data-value="12">12</button>
+                            </div>
+                            <div class="verification-feedback" id="verificationFeedback"></div>
+                            <input type="hidden" id="isHuman" value="false">
+                        </div>
+                        
+                        <button type="submit" class="btn" style="width: 100%;" id="submitBtn" disabled>Envoyer le message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Creative Code</h3>
+                    <p>Une équipe de développeurs et graphistes passionnés, unis pour créer des projets inspirants et performants.</p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/samuel-avocevou-932561365" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://wa.me/22957783280" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://facebook.com/samuel.avocevou.1" target="_blank"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Navigation</h3>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#formations">Formations</a></li>
+                        <li><a href="#equipe">Équipe</a></li>
+                        <li><a href="#process">Processus</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#">Développement Web</a></li>
+                        <li><a href="#">Applications Mobiles</a></li>
+                        <li><a href="#">Design UI/UX</a></li>
+                        <li><a href="#">E-commerce</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> creativecode.serj@gmail.com</li>
+                        <li><i class="fas fa-phone"></i> +229 57783280</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Bénin</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Creative Code. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cookies Banner -->
+    <div class="cookies-banner" id="cookiesBanner">
+        <div class="cookies-content">
+            <div class="cookies-text">
+                <p>Nous utilisons des cookies pour améliorer votre expérience sur notre site. En continuant à naviguer, vous acceptez notre utilisation des cookies.</p>
+            </div>
+            <div class="cookies-buttons">
+                <button class="btn" id="acceptCookies">Accepter</button>
+                <button class="btn btn-secondary" id="rejectCookies">Refuser</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de confirmation -->
+    <div class="modal" id="confirmationModal">
+        <div class="modal-content">
+            <h3>Message envoyé avec succès!</h3>
+            <p>Nous avons bien reçu votre message et nous vous contacterons dans les plus brefs délais.</p>
+            <button class="btn" id="closeModal">Fermer</button>
+        </div>
+    </div>
+
+    <!-- Modal d'inscription formation -->
+    <div class="modal" id="formationModal">
+        <div class="modal-content">
+            <h3 id="formationModalTitle">Inscription à la formation</h3>
+            <form id="formationForm">
+                <div class="form-group">
+                    <label for="formationNom">Nom complet *</label>
+                    <input type="text" id="formationNom" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="formationEmail">Email *</label>
+                    <input type="email" id="formationEmail" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="formationPhone">Téléphone *</label>
+                    <input type="tel" id="formationPhone" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="formationNiveau">Niveau actuel</label>
+                    <select id="formationNiveau" class="form-control">
+                        <option value="Débutant">Débutant</option>
+                        <option value="Intermédiaire">Intermédiaire</option>
+                        <option value="Avancé">Avancé</option>
+                    </select>
+                </div>
+                <input type="hidden" id="selectedFormation">
+                <div class="form-buttons">
+                    <button type="submit" class="btn">S'inscrire</button>
+                    <button type="button" class="btn btn-secondary" id="closeFormationModal">Annuler</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
